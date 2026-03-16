@@ -1,0 +1,11 @@
+README.md
+pyproject.toml
+mazegen/__init__.py
+mazegen/animator.py
+mazegen/builder.py
+mazegen/models.py
+mazegen/solver.py
+mazegen.egg-info/PKG-INFO
+mazegen.egg-info/SOURCES.txt
+mazegen.egg-info/dependency_links.txt
+mazegen.egg-info/top_level.txt
